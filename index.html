@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV – Luis Gustavo Llanos Cruz</title>
+  <meta name="description" content="Currículum vitae de Luis Gustavo Llanos Cruz. Atención al cliente, gestión de personal e informática." />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg:#0b0f14; --panel:#0f172a; --muted:#94a3b8; --text:#e2e8f0;
+      --primary:#22d3ee; --ring:rgba(34,211,238,.2); --card:#111827;
+      --accent:#60a5fa; --border: rgba(226,232,240,.12);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f8fafc; --panel:#ffffff; --muted:#475569; --text:#0f172a; --card:#ffffff; --border: rgba(15,23,42,.12); --primary:#2563eb; --accent:#0ea5e9; --ring: rgba(37,99,235,.18); }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font:16px/1.6 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; color:var(--text);
+      background:
+        radial-gradient(1000px 600px at 120% -20%, color-mix(in oklab, var(--accent) 10%, transparent), transparent 60%),
+        radial-gradient(900px 500px at -10% 120%, color-mix(in oklab, var(--primary) 12%, transparent), transparent 60%),
+        var(--bg);
+    }
+    .wrap{max-width:1100px; margin:0 auto; padding:24px}
+    .layout{display:grid; grid-template-columns: 300px 1fr; gap:22px}
+    @media (max-width: 900px){ .layout{grid-template-columns: 1fr} .sidebar{position:static} }
+    .sidebar{position:sticky; top:18px; align-self:start; background:var(--panel); border:1px solid var(--border);
+      border-radius:18px; padding:18px}
+    .brand{display:flex; gap:12px; align-items:center; margin-bottom:8px}
+    .avatar{width:64px; height:64px; border-radius:50%; display:grid; place-items:center; color:white; font-weight:800;
+       background: conic-gradient(from 0deg, var(--primary), var(--accent));}
+    h1{font-size:clamp(22px,3.5vw,28px); margin:0}
+    .subtitle{margin:4px 0 0; color:var(--muted); font-size:14px}
+    .nav{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+    .chip{font-size:13px; padding:8px 12px; border-radius:999px; background:color-mix(in oklab, var(--panel) 60%, transparent);
+      border:1px solid var(--border); text-decoration:none; color:inherit}
+    .card{background:var(--panel); border:1px solid var(--border); border-radius:18px; padding:18px}
+    h2{font-size:18px; margin:0 0 10px}
+    .stack{display:grid; gap:14px}
+    .item{display:grid; grid-template-columns: 1fr auto; gap:6px 12px; padding:12px; border-radius:14px}
+    .item + .item{border-top:1px dashed var(--border)}
+    .item h3{margin:0; font-size:16px}
+    .when{color:var(--muted); font-size:13px; white-space:nowrap}
+    ul.clean{list-style:none; padding:0; margin:0; display:grid; gap:6px}
+    .tags{display:flex; flex-wrap:wrap; gap:8px}
+    .tag{font-size:12px; padding:6px 10px; border-radius:999px; border:1px solid var(--border)}
+    .contact a{color:inherit; text-decoration:none; border-bottom:1px dashed var(--border)}
+    footer{margin-top:22px; color:var(--muted); font-size:13px; text-align:center}
+    .btn{appearance:none; border:1px solid var(--border); background:transparent; color:inherit; padding:10px 14px; border-radius:12px; cursor:pointer}
+    .print{position:fixed; right:18px; bottom:18px; z-index:10}
+    @media print{ .print{display:none} .sidebar{position:static} body{background:#fff} .card, .sidebar{break-inside:avoid} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="layout">
+      <aside class="sidebar" id="perfil" itemscope itemtype="https://schema.org/Person">
+        <div class="brand">
+          <div class="avatar" aria-hidden="true">LG</div>
+          <div>
+            <h1 itemprop="name">Luis Gustavo Llanos Cruz</h1>
+            <p class="subtitle">Atención al Cliente • Gestión de Personal • Soporte Informático</p>
+          </div>
+        </div>
+        <div class="stack">
+          <section class="card">
+            <h2>Perfil</h2>
+            <p itemprop="description">Profesional orientado al servicio con experiencia en atención al cliente, gestión de personal y soporte informático. Resolutivo, organizado y con aprendizaje rápido.</p>
+            <div class="tags" aria-label="Habilidades clave">
+              <span class="tag">Atención al cliente</span>
+              <span class="tag">Gestión de personal</span>
+              <span class="tag">Informática avanzada</span>
+              <span class="tag">Software de gestión</span>
+              <span class="tag">Trabajo en equipo</span>
+            </div>
+          </section>
+          <section class="card" id="contacto">
+            <h2>Contacto</h2>
+            <div class="stack contact">
+              <div><strong>Correo:</strong> <a itemprop="email" href="mailto:gustavo.contacto77@gmail.com">gustavo.contacto77@gmail.com</a></div>
+              <div><strong>Celular:</strong> <a itemprop="telephone" href="tel:+59171086836">+591 710 86836</a></div>
+              <div><strong>WhatsApp/Ref.:</strong> <a href="https://wa.me/59177064924" rel="noopener">770 64924</a></div>
+              <div><strong>Dirección:</strong> <span itemprop="address">Av. Viru Viru - C/ Sucre - S/N, Lado Este Estadio Samuel Vaca Jiménez</span></div>
+              <div><strong>Nacimiento:</strong> <time datetime="2000-07-05">05/07/2000</time></div>
+              <div><strong>CI:</strong> 7809487 SC</div>
+            </div>
+          </section>
+          <nav class="card" aria-label="Navegación">
+            <h2>Secciones</h2>
+            <div class="nav">
+              <a class="chip" href="#experiencia">Experiencia</a>
+              <a class="chip" href="#educacion">Formación</a>
+              <a class="chip" href="#cursos">Cursos</a>
+              <a class="chip" href="#habilidades">Habilidades</a>
+              <button class="chip" onclick="window.print()">Imprimir</button>
+            </div>
+          </nav>
+        </div>
+      </aside>
+
+      <main class="stack">
+        <section id="experiencia" class="card">
+          <h2>Experiencia Laboral</h2>
+          <article class="item" itemscope itemtype="https://schema.org/Organization">
+            <div>
+              <h3><span itemprop="name">Italsa S.A</span> · <small>Atención al Cliente</small></h3>
+              <ul class="clean">
+                <li>Recepción y seguimiento de solicitudes de clientes; derivación eficiente a áreas correspondientes.</li>
+                <li>Registro y actualización de datos en software de gestión.</li>
+                <li>Apoyo en resolución de incidencias y postventa.</li>
+              </ul>
+            </div>
+            <div class="when">Sep 2024 – Presente</div>
+          </article>
+          <article class="item" itemscope itemtype="https://schema.org/Organization">
+            <div>
+              <h3><span itemprop="name">Arthur Multiservice E.I.R.L</span> · <small>Gestión de Personal</small></h3>
+              <ul class="clean">
+                <li>Coordinación de horarios y asistencia del personal.</li>
+                <li>Soporte en procesos administrativos y documentación.</li>
+              </ul>
+            </div>
+            <div class="when">Ago 2022 – Ago 2023</div>
+          </article>
+          <article class="item" itemscope itemtype="https://schema.org/Organization">
+            <div>
+              <h3><span itemprop="name">Librería Litoral</span> · <small>Atención al Cliente</small></h3>
+              <ul class="clean">
+                <li>Asesoramiento de productos, manejo de caja y reposición.</li>
+                <li>Control básico de inventario y orden del punto de venta.</li>
+              </ul>
+            </div>
+            <div class="when">Sep 2019 – Mar 2021</div>
+          </article>
+        </section>
+
+        <section id="educacion" class="card">
+          <h2>Formación Académica</h2>
+          <article class="item">
+            <div>
+              <h3>Universidad Privada Domingo Savio</h3>
+              <div>6.º semestre (Actualmente cursando)</div>
+            </div>
+            <div class="when">En curso</div>
+          </article>
+          <article class="item">
+            <div>
+              <h3>Unidad Educativa Elvira Castedo Vda. de Jordán</h3>
+              <div>Santa Cruz de la Sierra – Warnes · Bachiller</div>
+            </div>
+            <div class="when">2018</div>
+          </article>
+        </section>
+
+        <section id="cursos" class="card">
+          <h2>Capacitaciones y Cursos</h2>
+          <article class="item">
+            <div>
+              <h3>Operador de Computadoras</h3>
+              <div>Instituto Técnico San Pablo del Oriente</div>
+            </div>
+            <div class="when">Finalizado · Ago 2017</div>
+          </article>
+          <article class="item">
+            <div>
+              <h3>Mantenimiento y Reparación de Computadoras</h3>
+              <div>Instituto Técnico Domingo Savio</div>
+            </div>
+            <div class="when">Duración: 3 meses</div>
+          </article>
+          <article class="item">
+            <div>
+              <h3>Taller de Mantenimiento y Reparación de Computadora</h3>
+              <div>Subgobernación de la Provincia Warnes</div>
+            </div>
+            <div class="when">—</div>
+          </article>
+        </section>
+
+        <section id="habilidades" class="card">
+          <h2>Habilidades Técnicas</h2>
+          <div class="tags">
+            <span class="tag">Manejo de software de gestión</span>
+            <span class="tag">Informática avanzada</span>
+            <span class="tag">Software de diseño (básico)</span>
+            <span class="tag">Atención al cliente</span>
+            <span class="tag">Trabajo en equipo</span>
+          </div>
+        </section>
+
+        <footer class="card">
+          © <span id="y"></span> Luis Gustavo Llanos Cruz · <span id="updated"></span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <button class="btn print" onclick="window.print()" title="Imprimir / Guardar PDF">🖨️</button>
+
+  <script>
+    const y = document.getElementById('y');
+    if (y) y.textContent = new Date().getFullYear();
+    const up = document.getElementById('updated');
+    if (up) up.textContent = `Última actualización: ${new Date().toLocaleDateString('es-BO', {year:'numeric', month:'2-digit', day:'2-digit'})}`;
+  </script>
+</body>
+</html>
